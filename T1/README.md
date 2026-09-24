@@ -10,4 +10,6 @@ Esto es el tema 1.
 - touch
 - rmdir 
 
+Vamos a ver más comdandos.
+
     
