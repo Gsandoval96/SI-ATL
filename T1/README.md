@@ -4,13 +4,15 @@ Como herramienta para acceder a la **terminal de Linux** sin necesidad de tener 
 
 ## Listado de comandos de Linux
 
-- [ls](#ls-sec-1)
+- [ls](#ls) -> lista archivos del directorio
 - mkdir
 - cd
 - touch
 - rmdir 
 
-## ls {#sec-1}
+## ls
+
+
 
 
 
