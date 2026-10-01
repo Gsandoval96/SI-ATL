@@ -9,6 +9,14 @@ Como herramienta para acceder a la **terminal de Linux** sin necesidad de tener 
 - cd
 - touch
 - rmdir 
+- tree
+- rm
+- man
+- clear
+- nano
+- cat
+- cp -> copiar (copiar y pegar)
+- mv -> mover (cortar y pegar)
 
 ## ls
 
