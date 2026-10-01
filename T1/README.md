@@ -17,6 +17,9 @@ Como herramienta para acceder a la **terminal de Linux** sin necesidad de tener 
 - cat
 - cp -> copiar (copiar y pegar)
 - mv -> mover (cortar y pegar)
+- **scripts bash**
+- chmod
+- history
 
 ## ls
 
