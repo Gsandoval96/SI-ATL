@@ -12,14 +12,12 @@ echo '------------------COMIENZO MKDIR----------------'
 echo '-----------ARBOL DE DIRECTORIOS CREADO-----------'
 
 echo '------------COMIENZO hola_mundo.sh---------------'
-        cd pruebas/scripts 
-        #Estoy en ~/pruebas/scripts
+        cd pruebas/scripts #Estoy en ~/pruebas/scripts
         touch hola_mundo.sh
         chmod +x hola_mundo.sh
 echo '---------CREADO hola_mundo.sh con permisos-----------'
 
 echo '----------COMIENZO ejecutar TREE-------------'
-        cd ~
-        #Estoy en ~
+        cd ~ #Estoy en ~
         tree pruebas
 echo '-----------EJECUTADO TREE--------------------------'

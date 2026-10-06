@@ -20,6 +20,7 @@ Como herramienta para acceder a la **terminal de Linux** sin necesidad de tener 
 - **scripts bash**
 - chmod
 - history
+- echo
 
 ## ls
 
