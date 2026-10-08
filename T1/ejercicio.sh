@@ -1,6 +1,7 @@
 #!/bin/bash
 
 # Creacion del arbol de directorios
+cd ~
 mkdir ejercicio
 
 cd ejercicio
@@ -19,3 +20,14 @@ mkdir SI PROG EED IPE SOS DIG LM BBDD
 
 cd ../scripts
 touch hola.sh nombre.sh
+
+# Añadir contenido a los archivos mediante echo
+echo '#!/bin/bash' >> hola.sh
+echo "echo 'Hola mundo'" >> hola.sh
+
+echo '#!/bin/bash' >> nombre.sh
+echo "echo 'Hola'" >> nombre.sh
+echo 'cat ~/ejercicio/atlantida/nombre.txt' >> nombre.sh
+
+
+
