@@ -29,6 +29,7 @@ echo '#!/bin/bash' >> nombre.sh
 echo "echo 'Hola'" >> nombre.sh
 echo 'cat ~/ejercicio/atlantida/nombre.txt' >> nombre.sh
 
+echo 'Guillermo Sandoval Schmidt' >> ../nombre.txt
 
 # Instalación y ejecucion de tree
 apt install tree
