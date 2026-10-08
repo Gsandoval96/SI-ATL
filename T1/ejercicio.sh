@@ -31,11 +31,11 @@ echo 'cat ~/ejercicio/atlantida/nombre.txt' >> nombre.sh
 
 echo 'Guillermo Sandoval Schmidt' >> ../nombre.txt
 
-# Instalación y ejecucion de tree
+# Instalacion y ejecucion de tree
 apt install tree
 tree ~/ejercicio
 
-# Permisos y ejecución de los scripts
+# Permisos y ejecucion de los scripts
 chmod +x hola.sh nombre.sh
 ./hola.sh
 ./nombre.sh
