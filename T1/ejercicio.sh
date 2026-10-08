@@ -30,4 +30,11 @@ echo "echo 'Hola'" >> nombre.sh
 echo 'cat ~/ejercicio/atlantida/nombre.txt' >> nombre.sh
 
 
+# Instalación y ejecucion de tree
+apt install tree
+tree ~/ejercicio
 
+# Permisos y ejecución de los scripts
+chmod +x hola.sh nombre.sh
+./hola.sh
+./nombre.sh
