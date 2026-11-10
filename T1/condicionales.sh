@@ -6,9 +6,8 @@ jubilado=65
 echo "Por favor, introduzca su edad:"
 read edad
 
-if [ $edad -ge $jubilado ]; then
+if [ $edad >= 65 ]; then
     echo "Esta usted jubilado"
-elif [ $edad -ge $mayoria ]; then
+elif [ $edad >= 18 ]; then
     echo "Es usted mayor de edad"
-else
-    echo "Es usted menor de edad"
+fi
